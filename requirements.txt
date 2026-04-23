@@ -1,0 +1,12 @@
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-openai
+langchain-community>=0.3.0
+langchain-text-splitters
+langchain-huggingface
+langgraph>=0.2.0
+faiss-cpu>=1.7.4
+sentence-transformers
+python-dotenv>=1.0.0
+streamlit>=1.38.0
